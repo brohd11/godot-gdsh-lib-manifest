@@ -28,6 +28,19 @@
       "requires": [
         "brohd11/godot-gdsh-lib-level"
       ]
+    },
+    {
+      "name": "namespace",
+      "repo": "brohd11/godot-namespace",
+      "summary": "Namespace-style file generator",
+      "tags": [
+        "script"
+      ],
+      "tag": "v0.8.1",
+      "commit": "a56fcb6c6f365e12be6f24c4c349466b6804be9a",
+      "asset": "namespace.zip",
+      "sha256": "93ed304fcf2c8547d1a97c02170812b11b87cd1f12b0ad7f661f149b7c6b7a9c",
+      "requires": []
     }
   ]
 }
