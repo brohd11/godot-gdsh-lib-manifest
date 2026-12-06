@@ -36,10 +36,24 @@
       "tags": [
         "script"
       ],
-      "tag": "v0.8.1",
-      "commit": "a56fcb6c6f365e12be6f24c4c349466b6804be9a",
-      "asset": "namespace.zip",
-      "sha256": "93ed304fcf2c8547d1a97c02170812b11b87cd1f12b0ad7f661f149b7c6b7a9c",
+      "tag": "v0.8.3",
+      "commit": "fef5143ccd06d2dce08c68da0f69224d61e83254",
+      "asset": "namespace-gdsh.zip",
+      "sha256": "9e0fc10036070c105df35098cbd78d434c122be1d5fb0f09afc993691d8517f3",
+      "requires": []
+    },
+    {
+      "name": "gdpackage",
+      "repo": "brohd11/godot-gdpackage",
+      "summary": "GDPackage commands: release exports, test CI, installs, requires",
+      "tags": [
+        "packages",
+        "export"
+      ],
+      "tag": "v0.14.2",
+      "commit": "9deaf73b81a37ad88504e1ac7878de5313ffcb8a",
+      "asset": "gdpackage-gdsh.zip",
+      "sha256": "9d0479bc659ed361de5b714f816ae5d2c5f63b281d934253163ade764398d15f",
       "requires": []
     }
   ]
