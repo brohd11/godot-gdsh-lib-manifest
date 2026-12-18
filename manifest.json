@@ -50,10 +50,10 @@
         "packages",
         "export"
       ],
-      "tag": "v0.14.3",
-      "commit": "7e2cab3379c6a4225982be1000dfe0b57509c33a",
+      "tag": "v0.14.5",
+      "commit": "5763676817d3d779ec60d10f8e6cc36be512e50e",
       "asset": "gdpackage-gdsh.zip",
-      "sha256": "3ac0b29f7a15f6a5ad4c464caac731443aaf0ec835f21c349fb45509370255e8",
+      "sha256": "050b5989c68960f8556378828b5f4b0d721c70276e4337a646eb3fe282522564",
       "requires": []
     }
   ]
