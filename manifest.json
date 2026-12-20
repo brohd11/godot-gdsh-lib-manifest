@@ -36,10 +36,10 @@
       "tags": [
         "script"
       ],
-      "tag": "v0.8.3",
-      "commit": "fef5143ccd06d2dce08c68da0f69224d61e83254",
+      "tag": "v0.8.8",
+      "commit": "c391e24ce9135d3e08739ecf7503641edf090c5c",
       "asset": "namespace-gdsh.zip",
-      "sha256": "9e0fc10036070c105df35098cbd78d434c122be1d5fb0f09afc993691d8517f3",
+      "sha256": "008420d44df2ff3c483600283d467c9ce4602e343d3951786e1463ae1825a573",
       "requires": []
     },
     {
